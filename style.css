@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background: linear-gradient(135deg, #000000, #0e53a1);
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.card {
+    border: 0;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background: #f8f9fa;
+}
